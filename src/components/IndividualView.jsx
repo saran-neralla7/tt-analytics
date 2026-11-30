@@ -96,6 +96,36 @@ function extractWorkloadBreakdowns(assignmentsStr) {
 }
 
 /**
+ * Extracts subject-wise breakdown for a specific workload type ('theory', 'tutorial', 'lab')
+ * Groups courses by subject code, aggregating branch-level hours for one-subject-per-line display.
+ */
+function getSubjectBreakdowns(facultyObj, type) {
+  const courses = (facultyObj?.assignedCourses || []).filter(c => {
+    if (type === 'tutorial') return c.type === 'tutorial' || c.type === 'tut';
+    return c.type === type;
+  });
+
+  const bySubject = {};
+  courses.forEach(c => {
+    const subjCode = (c.code || c.subject || '').trim();
+    if (!subjCode) return;
+    if (!bySubject[subjCode]) {
+      bySubject[subjCode] = {
+        code: subjCode,
+        fullName: c.subject || subjCode,
+        branches: {},
+        totalHours: 0
+      };
+    }
+    const b = formatBranchName(c.branch || 'General');
+    bySubject[subjCode].branches[b] = (bySubject[subjCode].branches[b] || 0) + (c.hours || 0);
+    bySubject[subjCode].totalHours += (c.hours || 0);
+  });
+
+  return Object.values(bySubject);
+}
+
+/**
  * Single Faculty Timetable Card
  * - When showBreakdown is true (single faculty view), renders the Assigned Subjects Breakdown card.
  * - When showBreakdown is false (all faculty view), renders ONLY the timetable grid.
@@ -2128,6 +2158,9 @@ export default function IndividualView({ timetableData, universityInfo, facultyL
                     const cleanShort = (f.shortName || '').replace(/^(Dr\.|Mr\.|Mrs\.|Ms\.)\s*/i, '').trim();
                     const isSelected = selectedFaculty === f.fullName;
                     const breakdowns = extractWorkloadBreakdowns(f.assignments);
+                    const theorySubjects = getSubjectBreakdowns(f, 'theory');
+                    const tutSubjects = getSubjectBreakdowns(f, 'tutorial');
+                    const labSubjects = getSubjectBreakdowns(f, 'lab');
 
                     return (
                       <tr
@@ -2153,48 +2186,93 @@ export default function IndividualView({ timetableData, universityInfo, facultyL
                           {f.designation || 'Assistant Professor'}
                         </td>
                         
-                        {/* Theory Workload: single-line text */}
+                        {/* Theory Workload: one subject per line with branch hours */}
                         <td className="py-2 px-2.5 border-r border-gray-200 text-left align-middle text-[11px]">
                           {f.theoryLoad > 0 ? (
-                            <div className="flex items-baseline gap-1">
-                              <span className="font-mono font-black text-blue-900 text-xs">
+                            <div className="flex items-start gap-1.5 py-0.5">
+                              <span className="font-mono font-black text-blue-900 text-xs shrink-0 mt-0.5">
                                 {f.theoryLoad}
                               </span>
-                              <span className="text-slate-600 text-[10.5px] font-medium">
-                                ({Object.entries(breakdowns.theoryByBranch).map(([b, hrs]) => `${b}: ${hrs}`).join(', ')})
-                              </span>
+                              <div className="flex flex-col gap-0.5 flex-1 min-w-0">
+                                {theorySubjects.length > 0 ? (
+                                  theorySubjects.map((s) => (
+                                    <div key={s.code} className="text-[10.5px] leading-snug">
+                                      <span className="font-bold text-slate-900" title={s.fullName}>
+                                        {s.code}
+                                      </span>
+                                      <span className="text-slate-600 font-medium ml-1">
+                                        ({Object.entries(s.branches).map(([b, hrs]) => `${b}: ${hrs}`).join(', ')})
+                                      </span>
+                                    </div>
+                                  ))
+                                ) : (
+                                  <span className="text-slate-600 text-[10.5px] font-medium">
+                                    ({Object.entries(breakdowns.theoryByBranch).map(([b, hrs]) => `${b}: ${hrs}`).join(', ')})
+                                  </span>
+                                )}
+                              </div>
                             </div>
                           ) : (
                             <span className="font-mono font-bold text-slate-400 text-xs">0</span>
                           )}
                         </td>
 
-                        {/* Tutorial Workload: single-line text */}
+                        {/* Tutorial Workload: one subject per line with branch hours */}
                         <td className="py-2 px-2.5 border-r border-gray-200 text-left align-middle text-[11px]">
                           {f.tutLoad > 0 ? (
-                            <div className="flex items-baseline gap-1">
-                              <span className="font-mono font-black text-amber-900 text-xs">
+                            <div className="flex items-start gap-1.5 py-0.5">
+                              <span className="font-mono font-black text-amber-900 text-xs shrink-0 mt-0.5">
                                 {f.tutLoad}
                               </span>
-                              <span className="text-slate-600 text-[10.5px] font-medium">
-                                ({Object.entries(breakdowns.tutByBranch).map(([b, hrs]) => `${b}: ${hrs}`).join(', ')})
-                              </span>
+                              <div className="flex flex-col gap-0.5 flex-1 min-w-0">
+                                {tutSubjects.length > 0 ? (
+                                  tutSubjects.map((s) => (
+                                    <div key={s.code} className="text-[10.5px] leading-snug">
+                                      <span className="font-bold text-slate-900" title={s.fullName}>
+                                        {s.code}
+                                      </span>
+                                      <span className="text-slate-600 font-medium ml-1">
+                                        ({Object.entries(s.branches).map(([b, hrs]) => `${b}: ${hrs}`).join(', ')})
+                                      </span>
+                                    </div>
+                                  ))
+                                ) : (
+                                  <span className="text-slate-600 text-[10.5px] font-medium">
+                                    ({Object.entries(breakdowns.tutByBranch).map(([b, hrs]) => `${b}: ${hrs}`).join(', ')})
+                                  </span>
+                                )}
+                              </div>
                             </div>
                           ) : (
                             <span className="font-mono font-bold text-slate-400 text-xs">0</span>
                           )}
                         </td>
 
-                        {/* Lab Workload: single-line text */}
+                        {/* Lab Workload: one subject per line with branch hours */}
                         <td className="py-2 px-2.5 border-r border-gray-200 text-left align-middle text-[11px]">
                           {f.labLoad > 0 ? (
-                            <div className="flex items-baseline gap-1">
-                              <span className="font-mono font-black text-purple-900 text-xs">
+                            <div className="flex items-start gap-1.5 py-0.5">
+                              <span className="font-mono font-black text-purple-900 text-xs shrink-0 mt-0.5">
                                 {f.labLoad}
                               </span>
-                              <span className="text-slate-600 text-[10.5px] font-medium">
-                                ({Object.entries(breakdowns.labByBranch).map(([b, hrs]) => `${b}: ${hrs}`).join(', ')})
-                              </span>
+                              <div className="flex flex-col gap-0.5 flex-1 min-w-0">
+                                {labSubjects.length > 0 ? (
+                                  labSubjects.map((s) => (
+                                    <div key={s.code} className="text-[10.5px] leading-snug">
+                                      <span className="font-bold text-slate-900" title={s.fullName}>
+                                        {s.code}
+                                      </span>
+                                      <span className="text-slate-600 font-medium ml-1">
+                                        ({Object.entries(s.branches).map(([b, hrs]) => `${b}: ${hrs}`).join(', ')})
+                                      </span>
+                                    </div>
+                                  ))
+                                ) : (
+                                  <span className="text-slate-600 text-[10.5px] font-medium">
+                                    ({Object.entries(breakdowns.labByBranch).map(([b, hrs]) => `${b}: ${hrs}`).join(', ')})
+                                  </span>
+                                )}
+                              </div>
                             </div>
                           ) : (
                             <span className="font-mono font-bold text-slate-400 text-xs">0</span>
