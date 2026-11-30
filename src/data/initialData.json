@@ -1290,7 +1290,7 @@
             "subject": "AITA",
             "faculty": "Dr. I Srinivas Rao",
             "rawFaculty": "ISR",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false
           }
         ],
@@ -1299,7 +1299,7 @@
             "subject": "EME",
             "faculty": "Ms. K Manikyakanthi",
             "rawFaculty": "KMK",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false
           }
         ],
@@ -1308,7 +1308,7 @@
             "subject": "SUS. ENGG.",
             "faculty": "Dr. B Vidya",
             "rawFaculty": "BV",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false
           }
         ],
@@ -1317,7 +1317,7 @@
             "subject": "PPSTC",
             "faculty": "Mrs. DMV Priya",
             "rawFaculty": "DMVP",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false
           }
         ],
@@ -1326,7 +1326,7 @@
             "subject": "CAL & LA",
             "faculty": "Dr. B Bharathi",
             "rawFaculty": "BB",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false
           }
         ],
@@ -1424,7 +1424,7 @@
             "subject": "COM",
             "faculty": "Dr. P Srinivas Rao",
             "rawFaculty": "PSR",
-            "room": "G-408",
+            "room": "G-404",
             "isLab": false
           }
         ],
@@ -1433,7 +1433,7 @@
             "subject": "PPSTC",
             "faculty": "Mrs. DMV Priya",
             "rawFaculty": "DMVP",
-            "room": "G-408",
+            "room": "G-404",
             "isLab": false
           }
         ],
@@ -1442,7 +1442,7 @@
             "subject": "COM",
             "faculty": "Dr. P Srinivas Rao",
             "rawFaculty": "PSR",
-            "room": "G-408",
+            "room": "G-404",
             "isLab": false
           }
         ],
@@ -1451,7 +1451,7 @@
             "subject": "COUNSELLING",
             "faculty": "Dr. B Bharathi, Dr. Ch Alekya",
             "rawFaculty": "BB, CHA",
-            "room": "G-408",
+            "room": "G-404",
             "isLab": false,
             "isNonAcademic": true
           }
@@ -1463,7 +1463,7 @@
             "subject": "CAL & LA",
             "faculty": "Dr. B Bharathi",
             "rawFaculty": "BB",
-            "room": "G-408",
+            "room": "E-409",
             "isLab": false
           }
         ],
@@ -1472,7 +1472,7 @@
             "subject": "PPSTC",
             "faculty": "Mrs. DMV Priya",
             "rawFaculty": "DMVP",
-            "room": "G-408",
+            "room": "E-409",
             "isLab": false
           }
         ],
@@ -1481,7 +1481,7 @@
             "subject": "SUS. ENGG.",
             "faculty": "Dr. B Vidya",
             "rawFaculty": "BV",
-            "room": "G-408",
+            "room": "E-412",
             "isLab": false
           }
         ],
@@ -1490,7 +1490,7 @@
             "subject": "EME",
             "faculty": "Ms. K Manikyakanthi",
             "rawFaculty": "KMK",
-            "room": "G-408",
+            "room": "E-412",
             "isLab": false
           }
         ],
@@ -1499,7 +1499,7 @@
             "subject": "ESS. ENG. Tut.",
             "faculty": "Dr. Ch Alekya, Mr. PBS Krishnamuraju",
             "rawFaculty": "CHA, PBSKR",
-            "room": "E-408",
+            "room": "E-412",
             "isLab": false
           }
         ],
@@ -1508,7 +1508,7 @@
             "subject": "CAL & LA Tut.",
             "faculty": "Dr. B Bharathi, Dr. T Poornakantha",
             "rawFaculty": "BB, TPK",
-            "room": "G-408",
+            "room": "E-412",
             "isLab": false
           }
         ]
@@ -1538,7 +1538,7 @@
             "subject": "EME",
             "faculty": "Ms. K Manikyakanthi",
             "rawFaculty": "KMK",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false
           }
         ],
@@ -1547,7 +1547,7 @@
             "subject": "CAL & LA",
             "faculty": "Dr. B Bharathi",
             "rawFaculty": "BB",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false
           }
         ],
@@ -1775,8 +1775,8 @@
         "09:00-10:00": [
           {
             "subject": "ESS. ENG. Tut. .",
-            "faculty": "Dr. VVL Usha Ramani, Dr. I Rajasekhar, Dr. J RajaRatnam",
-            "rawFaculty": "VVLUR, IRS, JRR,",
+            "faculty": "Dr. VVL Usha Ramani, Dr. I Rajasekhar, Dr. Ch Alekya",
+            "rawFaculty": "VVLUR, IRS, CHA",
             "room": "G-402",
             "isLab": false
           },
@@ -6258,7 +6258,7 @@
         "facultyFullName": "Dr. B Bharathi",
         "tutorialShort": "BB\nTPK",
         "tutorialFullName": "Dr. B Bharathi\nDr. T Poornakantha",
-        "room": "G-408",
+        "room": "E-411",
         "isLab": false
       },
       {
@@ -6269,7 +6269,7 @@
         "facultyFullName": "Dr. P Srinivas Rao",
         "tutorialShort": "",
         "tutorialFullName": "",
-        "room": "G-408",
+        "room": "E-411",
         "isLab": false
       },
       {
@@ -6280,7 +6280,7 @@
         "facultyFullName": "Mrs. DMV Priya",
         "tutorialShort": "",
         "tutorialFullName": "",
-        "room": "G-408",
+        "room": "E-411",
         "isLab": false
       },
       {
@@ -6291,7 +6291,7 @@
         "facultyFullName": "Dr. I Srinivas Rao",
         "tutorialShort": "",
         "tutorialFullName": "",
-        "room": "G-408",
+        "room": "E-411",
         "isLab": false
       },
       {
@@ -6302,7 +6302,7 @@
         "facultyFullName": "Ms. K Manikyakanthi",
         "tutorialShort": "",
         "tutorialFullName": "",
-        "room": "G-408",
+        "room": "E-411",
         "isLab": false
       },
       {
@@ -6313,7 +6313,7 @@
         "facultyFullName": "Dr. B Vidya",
         "tutorialShort": "",
         "tutorialFullName": "",
-        "room": "G-408",
+        "room": "E-411",
         "isLab": false
       },
       {
@@ -6324,7 +6324,7 @@
         "facultyFullName": "Dr. Ch Alekya\nDr. VVL Usha Ramani",
         "tutorialShort": "",
         "tutorialFullName": "",
-        "room": "G-408",
+        "room": "E-411",
         "isLab": false
       },
       {
@@ -12502,10 +12502,10 @@
               "branch": "MECH-ROBOTICS",
               "day": "WED",
               "slot": "03:15-04:15",
-              "label": "COUNSELLING / BB, CHA / G-408",
+              "label": "COUNSELLING / BB, CHA / G-404",
               "faculty": "Dr. B Bharathi, Dr. Ch Alekya",
               "rawFaculty": "BB, CHA",
-              "room": "G-408",
+              "room": "G-404",
               "isSports": false,
               "isCounselling": true,
               "isLibrary": false
@@ -13015,10 +13015,10 @@
               "branch": "MECH-ROBOTICS",
               "day": "WED",
               "slot": "03:15-04:15",
-              "label": "COUNSELLING / BB, CHA / G-408",
+              "label": "COUNSELLING / BB, CHA / G-404",
               "faculty": "Dr. B Bharathi, Dr. Ch Alekya",
               "rawFaculty": "BB, CHA",
-              "room": "G-408",
+              "room": "G-404",
               "isSports": false,
               "isCounselling": true,
               "isLibrary": false
@@ -13306,10 +13306,10 @@
               "branch": "MECH-ROBOTICS",
               "day": "WED",
               "slot": "03:15-04:15",
-              "label": "COUNSELLING / BB, CHA / G-408",
+              "label": "COUNSELLING / BB, CHA / G-404",
               "faculty": "Dr. B Bharathi, Dr. Ch Alekya",
               "rawFaculty": "BB, CHA",
-              "room": "G-408",
+              "room": "G-404",
               "isSports": false,
               "isCounselling": true,
               "isLibrary": false
@@ -13978,10 +13978,10 @@
             "branch": "MECH-ROBOTICS",
             "day": "WED",
             "slot": "03:15-04:15",
-            "label": "COUNSELLING / BB, CHA / G-408",
+            "label": "COUNSELLING / BB, CHA / G-404",
             "faculty": "Dr. B Bharathi, Dr. Ch Alekya",
             "rawFaculty": "BB, CHA",
-            "room": "G-408",
+            "room": "G-404",
             "isSports": false,
             "isCounselling": true,
             "isLibrary": false
@@ -14340,10 +14340,10 @@
             "branch": "MECH-ROBOTICS",
             "day": "WED",
             "slot": "03:15-04:15",
-            "label": "COUNSELLING / BB, CHA / G-408",
+            "label": "COUNSELLING / BB, CHA / G-404",
             "faculty": "Dr. B Bharathi, Dr. Ch Alekya",
             "rawFaculty": "BB, CHA",
-            "room": "G-408",
+            "room": "G-404",
             "isSports": false,
             "isCounselling": true,
             "isLibrary": false
@@ -15661,7 +15661,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "COM",
-            "room": "G-408",
+            "room": "G-404",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "PSR",
@@ -15672,7 +15672,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "COM",
-            "room": "G-408",
+            "room": "G-404",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "PSR",
@@ -16188,7 +16188,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "SUS. ENGG.",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "BV",
@@ -16260,7 +16260,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "SUS. ENGG.",
-            "room": "G-408",
+            "room": "E-412",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "BV",
@@ -18144,7 +18144,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "PPSTC",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "DMVP",
@@ -18225,7 +18225,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "PPSTC",
-            "room": "G-408",
+            "room": "G-404",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "DMVP",
@@ -18249,7 +18249,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "PPSTC",
-            "room": "G-408",
+            "room": "E-409",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "DMVP",
@@ -19016,7 +19016,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "AITA",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "ISR",
@@ -20713,6 +20713,17 @@
         ]
       },
       "WED": {
+        "09:00-10:00": [
+          {
+            "branch": "ECE-1",
+            "subject": "ESS. ENG. Tut. .",
+            "room": "G-402",
+            "isLab": false,
+            "isContinued": false,
+            "rawFaculty": "VVLUR, IRS, CHA",
+            "isNonAcademic": false
+          }
+        ],
         "11:15-12:15": [
           {
             "branch": "ECE-1",
@@ -20739,7 +20750,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "COUNSELLING",
-            "room": "G-408",
+            "room": "G-404",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "BB, CHA",
@@ -20774,7 +20785,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "ESS. ENG. Tut.",
-            "room": "E-408",
+            "room": "E-412",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "CHA, PBSKR",
@@ -20908,7 +20919,7 @@
             "room": "G-402",
             "isLab": false,
             "isContinued": false,
-            "rawFaculty": "VVLUR, IRS, JRR,",
+            "rawFaculty": "VVLUR, IRS, CHA",
             "isNonAcademic": false
           }
         ],
@@ -21076,17 +21087,6 @@
         ]
       },
       "WED": {
-        "09:00-10:00": [
-          {
-            "branch": "ECE-1",
-            "subject": "ESS. ENG. Tut. .",
-            "room": "G-402",
-            "isLab": false,
-            "isContinued": false,
-            "rawFaculty": "VVLUR, IRS, JRR,",
-            "isNonAcademic": false
-          }
-        ],
         "11:15-12:15": [
           {
             "branch": "ECE-VLSI",
@@ -21401,7 +21401,7 @@
             "room": "G-402",
             "isLab": false,
             "isContinued": false,
-            "rawFaculty": "VVLUR, IRS, JRR,",
+            "rawFaculty": "VVLUR, IRS, CHA",
             "isNonAcademic": false
           }
         ],
@@ -21609,7 +21609,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "ESS. ENG. Tut.",
-            "room": "E-408",
+            "room": "E-412",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "CHA, PBSKR",
@@ -22752,7 +22752,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "CAL & LA",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "BB",
@@ -22822,7 +22822,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "COUNSELLING",
-            "room": "G-408",
+            "room": "G-404",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "BB, CHA",
@@ -22846,7 +22846,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "CAL & LA",
-            "room": "G-408",
+            "room": "E-409",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "BB",
@@ -22857,7 +22857,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "CAL & LA Tut.",
-            "room": "G-408",
+            "room": "E-412",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "BB, TPK",
@@ -22881,7 +22881,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "CAL & LA",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "BB",
@@ -23727,7 +23727,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "CAL & LA Tut.",
-            "room": "G-408",
+            "room": "E-412",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "BB, TPK",
@@ -24339,7 +24339,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "EME",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "KMK",
@@ -24455,7 +24455,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "EME",
-            "room": "G-408",
+            "room": "E-412",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "KMK",
@@ -24468,7 +24468,7 @@
           {
             "branch": "MECH-ROBOTICS",
             "subject": "EME",
-            "room": "G-408",
+            "room": "E-411",
             "isLab": false,
             "isContinued": false,
             "rawFaculty": "KMK",
@@ -27626,7 +27626,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Sustainable Engineering",
           "code": "SUS. ENGG.",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 2,
           "type": "theory",
           "loadDetail": "2 theory = 2 periods"
@@ -28430,7 +28430,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Programming for Problem solving through C",
           "code": "PPSTC",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -28844,7 +28844,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "AI Tools and Applications",
           "code": "AITA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 1,
           "type": "theory",
           "loadDetail": "1 theory = 1 periods"
@@ -29631,8 +29631,8 @@
       "designation": "Assistant Professor",
       "theoryLoad": 0,
       "labLoad": 10,
-      "tutLoad": 2,
-      "totalLoad": 12,
+      "tutLoad": 3,
+      "totalLoad": 13,
       "assignedCourses": [
         {
           "branch": "ECE-1",
@@ -29651,6 +29651,15 @@
           "hours": 2,
           "type": "lab",
           "loadDetail": "2 lab = 2 periods"
+        },
+        {
+          "branch": "ECE-1",
+          "subject": "ESS. ENG. Tut. .",
+          "code": "ESS. ENG. Tut. .",
+          "room": "G-402",
+          "hours": 1,
+          "type": "tutorial",
+          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-1",
@@ -29674,7 +29683,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -29698,18 +29707,18 @@
           "loadDetail": "2 lab = 2 periods"
         }
       ],
-      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
+      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "12 + 1"
+      "displayLoad": "13 + 1"
     },
     {
       "sno": 39,
@@ -29800,8 +29809,8 @@
       "designation": "Assistant Professor - SG",
       "theoryLoad": 0,
       "labLoad": 6,
-      "tutLoad": 7,
-      "totalLoad": 13,
+      "tutLoad": 6,
+      "totalLoad": 12,
       "assignedCourses": [
         {
           "branch": "CIVIL",
@@ -29829,15 +29838,6 @@
           "hours": 4,
           "type": "lab",
           "loadDetail": "4 lab = 4 periods"
-        },
-        {
-          "branch": "ECE-1",
-          "subject": "ESS. ENG. Tut. .",
-          "code": "ESS. ENG. Tut. .",
-          "room": "G-402",
-          "hours": 1,
-          "type": "tutorial",
-          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-VLSI",
@@ -29876,7 +29876,7 @@
           "loadDetail": "2 tutorial = 2 periods"
         }
       ],
-      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
+      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
@@ -29887,7 +29887,7 @@
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "13 + 1"
+      "displayLoad": "12 + 1"
     },
     {
       "sno": 41,
@@ -30155,7 +30155,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -30686,7 +30686,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Calculus and Linear Algebra",
           "code": "CAL & LA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -30713,7 +30713,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -30726,7 +30726,7 @@
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
@@ -31167,7 +31167,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -31470,7 +31470,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Elements of Mechanical Engineering",
           "code": "EME",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 4,
           "type": "theory",
           "loadDetail": "4 theory = 4 periods"
@@ -33474,7 +33474,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Sustainable Engineering",
           "code": "SUS. ENGG.",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 2,
           "type": "theory",
           "loadDetail": "2 theory = 2 periods"
@@ -34278,7 +34278,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Programming for Problem solving through C",
           "code": "PPSTC",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -34692,7 +34692,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "AI Tools and Applications",
           "code": "AITA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 1,
           "type": "theory",
           "loadDetail": "1 theory = 1 periods"
@@ -35479,8 +35479,8 @@
       "designation": "Assistant Professor",
       "theoryLoad": 0,
       "labLoad": 10,
-      "tutLoad": 2,
-      "totalLoad": 12,
+      "tutLoad": 3,
+      "totalLoad": 13,
       "assignedCourses": [
         {
           "branch": "ECE-1",
@@ -35499,6 +35499,15 @@
           "hours": 2,
           "type": "lab",
           "loadDetail": "2 lab = 2 periods"
+        },
+        {
+          "branch": "ECE-1",
+          "subject": "ESS. ENG. Tut. .",
+          "code": "ESS. ENG. Tut. .",
+          "room": "G-402",
+          "hours": 1,
+          "type": "tutorial",
+          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-1",
@@ -35522,7 +35531,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -35546,18 +35555,18 @@
           "loadDetail": "2 lab = 2 periods"
         }
       ],
-      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
+      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "12 + 1"
+      "displayLoad": "13 + 1"
     },
     {
       "sno": 39,
@@ -35648,8 +35657,8 @@
       "designation": "Assistant Professor - SG",
       "theoryLoad": 0,
       "labLoad": 6,
-      "tutLoad": 7,
-      "totalLoad": 13,
+      "tutLoad": 6,
+      "totalLoad": 12,
       "assignedCourses": [
         {
           "branch": "CIVIL",
@@ -35677,15 +35686,6 @@
           "hours": 4,
           "type": "lab",
           "loadDetail": "4 lab = 4 periods"
-        },
-        {
-          "branch": "ECE-1",
-          "subject": "ESS. ENG. Tut. .",
-          "code": "ESS. ENG. Tut. .",
-          "room": "G-402",
-          "hours": 1,
-          "type": "tutorial",
-          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-VLSI",
@@ -35724,7 +35724,7 @@
           "loadDetail": "2 tutorial = 2 periods"
         }
       ],
-      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
+      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
@@ -35735,7 +35735,7 @@
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "13 + 1"
+      "displayLoad": "12 + 1"
     },
     {
       "sno": 41,
@@ -36003,7 +36003,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -36534,7 +36534,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Calculus and Linear Algebra",
           "code": "CAL & LA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -36561,7 +36561,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -36574,7 +36574,7 @@
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
@@ -37015,7 +37015,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -37318,7 +37318,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Elements of Mechanical Engineering",
           "code": "EME",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 4,
           "type": "theory",
           "loadDetail": "4 theory = 4 periods"
@@ -43198,7 +43198,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Sustainable Engineering",
           "code": "SUS. ENGG.",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 2,
           "type": "theory",
           "loadDetail": "2 theory = 2 periods"
@@ -43269,7 +43269,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Sustainable Engineering",
           "code": "SUS. ENGG.",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 2,
           "type": "theory",
           "loadDetail": "2 theory = 2 periods"
@@ -43340,7 +43340,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Sustainable Engineering",
           "code": "SUS. ENGG.",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 2,
           "type": "theory",
           "loadDetail": "2 theory = 2 periods"
@@ -43411,7 +43411,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Sustainable Engineering",
           "code": "SUS. ENGG.",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 2,
           "type": "theory",
           "loadDetail": "2 theory = 2 periods"
@@ -43482,7 +43482,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Sustainable Engineering",
           "code": "SUS. ENGG.",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 2,
           "type": "theory",
           "loadDetail": "2 theory = 2 periods"
@@ -43553,7 +43553,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Sustainable Engineering",
           "code": "SUS. ENGG.",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 2,
           "type": "theory",
           "loadDetail": "2 theory = 2 periods"
@@ -43624,7 +43624,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Sustainable Engineering",
           "code": "SUS. ENGG.",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 2,
           "type": "theory",
           "loadDetail": "2 theory = 2 periods"
@@ -48826,7 +48826,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Programming for Problem solving through C",
           "code": "PPSTC",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -48898,7 +48898,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Programming for Problem solving through C",
           "code": "PPSTC",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -48970,7 +48970,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Programming for Problem solving through C",
           "code": "PPSTC",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -49042,7 +49042,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Programming for Problem solving through C",
           "code": "PPSTC",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -49114,7 +49114,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Programming for Problem solving through C",
           "code": "PPSTC",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -49186,7 +49186,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Programming for Problem solving through C",
           "code": "PPSTC",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -49258,7 +49258,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Programming for Problem solving through C",
           "code": "PPSTC",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -51724,7 +51724,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "AI Tools and Applications",
           "code": "AITA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 1,
           "type": "theory",
           "loadDetail": "1 theory = 1 periods"
@@ -51778,7 +51778,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "AI Tools and Applications",
           "code": "AITA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 1,
           "type": "theory",
           "loadDetail": "1 theory = 1 periods"
@@ -51832,7 +51832,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "AI Tools and Applications",
           "code": "AITA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 1,
           "type": "theory",
           "loadDetail": "1 theory = 1 periods"
@@ -51886,7 +51886,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "AI Tools and Applications",
           "code": "AITA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 1,
           "type": "theory",
           "loadDetail": "1 theory = 1 periods"
@@ -51940,7 +51940,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "AI Tools and Applications",
           "code": "AITA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 1,
           "type": "theory",
           "loadDetail": "1 theory = 1 periods"
@@ -51994,7 +51994,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "AI Tools and Applications",
           "code": "AITA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 1,
           "type": "theory",
           "loadDetail": "1 theory = 1 periods"
@@ -52048,7 +52048,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "AI Tools and Applications",
           "code": "AITA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 1,
           "type": "theory",
           "loadDetail": "1 theory = 1 periods"
@@ -57329,8 +57329,8 @@
       "designation": "Assistant Professor",
       "theoryLoad": 0,
       "labLoad": 10,
-      "tutLoad": 2,
-      "totalLoad": 12,
+      "tutLoad": 3,
+      "totalLoad": 13,
       "assignedCourses": [
         {
           "branch": "ECE-1",
@@ -57349,6 +57349,15 @@
           "hours": 2,
           "type": "lab",
           "loadDetail": "2 lab = 2 periods"
+        },
+        {
+          "branch": "ECE-1",
+          "subject": "ESS. ENG. Tut. .",
+          "code": "ESS. ENG. Tut. .",
+          "room": "G-402",
+          "hours": 1,
+          "type": "tutorial",
+          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-1",
@@ -57372,7 +57381,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -57396,18 +57405,18 @@
           "loadDetail": "2 lab = 2 periods"
         }
       ],
-      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
+      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "12 + 1"
+      "displayLoad": "13 + 1"
     },
     "Dr. CHA": {
       "sno": 38,
@@ -57418,8 +57427,8 @@
       "designation": "Assistant Professor",
       "theoryLoad": 0,
       "labLoad": 10,
-      "tutLoad": 2,
-      "totalLoad": 12,
+      "tutLoad": 3,
+      "totalLoad": 13,
       "assignedCourses": [
         {
           "branch": "ECE-1",
@@ -57438,6 +57447,15 @@
           "hours": 2,
           "type": "lab",
           "loadDetail": "2 lab = 2 periods"
+        },
+        {
+          "branch": "ECE-1",
+          "subject": "ESS. ENG. Tut. .",
+          "code": "ESS. ENG. Tut. .",
+          "room": "G-402",
+          "hours": 1,
+          "type": "tutorial",
+          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-1",
@@ -57461,7 +57479,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -57485,18 +57503,18 @@
           "loadDetail": "2 lab = 2 periods"
         }
       ],
-      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
+      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "12 + 1"
+      "displayLoad": "13 + 1"
     },
     "Dr.CHA": {
       "sno": 38,
@@ -57507,8 +57525,8 @@
       "designation": "Assistant Professor",
       "theoryLoad": 0,
       "labLoad": 10,
-      "tutLoad": 2,
-      "totalLoad": 12,
+      "tutLoad": 3,
+      "totalLoad": 13,
       "assignedCourses": [
         {
           "branch": "ECE-1",
@@ -57527,6 +57545,15 @@
           "hours": 2,
           "type": "lab",
           "loadDetail": "2 lab = 2 periods"
+        },
+        {
+          "branch": "ECE-1",
+          "subject": "ESS. ENG. Tut. .",
+          "code": "ESS. ENG. Tut. .",
+          "room": "G-402",
+          "hours": 1,
+          "type": "tutorial",
+          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-1",
@@ -57550,7 +57577,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -57574,18 +57601,18 @@
           "loadDetail": "2 lab = 2 periods"
         }
       ],
-      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
+      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "12 + 1"
+      "displayLoad": "13 + 1"
     },
     "Mr. CHA": {
       "sno": 38,
@@ -57596,8 +57623,8 @@
       "designation": "Assistant Professor",
       "theoryLoad": 0,
       "labLoad": 10,
-      "tutLoad": 2,
-      "totalLoad": 12,
+      "tutLoad": 3,
+      "totalLoad": 13,
       "assignedCourses": [
         {
           "branch": "ECE-1",
@@ -57616,6 +57643,15 @@
           "hours": 2,
           "type": "lab",
           "loadDetail": "2 lab = 2 periods"
+        },
+        {
+          "branch": "ECE-1",
+          "subject": "ESS. ENG. Tut. .",
+          "code": "ESS. ENG. Tut. .",
+          "room": "G-402",
+          "hours": 1,
+          "type": "tutorial",
+          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-1",
@@ -57639,7 +57675,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -57663,18 +57699,18 @@
           "loadDetail": "2 lab = 2 periods"
         }
       ],
-      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
+      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "12 + 1"
+      "displayLoad": "13 + 1"
     },
     "Mrs. CHA": {
       "sno": 38,
@@ -57685,8 +57721,8 @@
       "designation": "Assistant Professor",
       "theoryLoad": 0,
       "labLoad": 10,
-      "tutLoad": 2,
-      "totalLoad": 12,
+      "tutLoad": 3,
+      "totalLoad": 13,
       "assignedCourses": [
         {
           "branch": "ECE-1",
@@ -57705,6 +57741,15 @@
           "hours": 2,
           "type": "lab",
           "loadDetail": "2 lab = 2 periods"
+        },
+        {
+          "branch": "ECE-1",
+          "subject": "ESS. ENG. Tut. .",
+          "code": "ESS. ENG. Tut. .",
+          "room": "G-402",
+          "hours": 1,
+          "type": "tutorial",
+          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-1",
@@ -57728,7 +57773,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -57752,18 +57797,18 @@
           "loadDetail": "2 lab = 2 periods"
         }
       ],
-      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
+      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "12 + 1"
+      "displayLoad": "13 + 1"
     },
     "Ms. CHA": {
       "sno": 38,
@@ -57774,8 +57819,8 @@
       "designation": "Assistant Professor",
       "theoryLoad": 0,
       "labLoad": 10,
-      "tutLoad": 2,
-      "totalLoad": 12,
+      "tutLoad": 3,
+      "totalLoad": 13,
       "assignedCourses": [
         {
           "branch": "ECE-1",
@@ -57794,6 +57839,15 @@
           "hours": 2,
           "type": "lab",
           "loadDetail": "2 lab = 2 periods"
+        },
+        {
+          "branch": "ECE-1",
+          "subject": "ESS. ENG. Tut. .",
+          "code": "ESS. ENG. Tut. .",
+          "room": "G-402",
+          "hours": 1,
+          "type": "tutorial",
+          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-1",
@@ -57817,7 +57871,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -57841,18 +57895,18 @@
           "loadDetail": "2 lab = 2 periods"
         }
       ],
-      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
+      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "12 + 1"
+      "displayLoad": "13 + 1"
     },
     "Dr. Ch Alekya": {
       "sno": 38,
@@ -57863,8 +57917,8 @@
       "designation": "Assistant Professor",
       "theoryLoad": 0,
       "labLoad": 10,
-      "tutLoad": 2,
-      "totalLoad": 12,
+      "tutLoad": 3,
+      "totalLoad": 13,
       "assignedCourses": [
         {
           "branch": "ECE-1",
@@ -57883,6 +57937,15 @@
           "hours": 2,
           "type": "lab",
           "loadDetail": "2 lab = 2 periods"
+        },
+        {
+          "branch": "ECE-1",
+          "subject": "ESS. ENG. Tut. .",
+          "code": "ESS. ENG. Tut. .",
+          "room": "G-402",
+          "hours": 1,
+          "type": "tutorial",
+          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-1",
@@ -57906,7 +57969,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -57930,18 +57993,18 @@
           "loadDetail": "2 lab = 2 periods"
         }
       ],
-      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
+      "assignments": "ECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-1 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nEEE → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-2 → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nMECH-ROBOTICS → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "12 + 1"
+      "displayLoad": "13 + 1"
     },
     "IRS": {
       "sno": 39,
@@ -58512,8 +58575,8 @@
       "designation": "Assistant Professor - SG",
       "theoryLoad": 0,
       "labLoad": 6,
-      "tutLoad": 7,
-      "totalLoad": 13,
+      "tutLoad": 6,
+      "totalLoad": 12,
       "assignedCourses": [
         {
           "branch": "CIVIL",
@@ -58541,15 +58604,6 @@
           "hours": 4,
           "type": "lab",
           "loadDetail": "4 lab = 4 periods"
-        },
-        {
-          "branch": "ECE-1",
-          "subject": "ESS. ENG. Tut. .",
-          "code": "ESS. ENG. Tut. .",
-          "room": "G-402",
-          "hours": 1,
-          "type": "tutorial",
-          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-VLSI",
@@ -58588,7 +58642,7 @@
           "loadDetail": "2 tutorial = 2 periods"
         }
       ],
-      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
+      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
@@ -58599,7 +58653,7 @@
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "13 + 1"
+      "displayLoad": "12 + 1"
     },
     "Dr. JRR": {
       "sno": 40,
@@ -58610,8 +58664,8 @@
       "designation": "Assistant Professor - SG",
       "theoryLoad": 0,
       "labLoad": 6,
-      "tutLoad": 7,
-      "totalLoad": 13,
+      "tutLoad": 6,
+      "totalLoad": 12,
       "assignedCourses": [
         {
           "branch": "CIVIL",
@@ -58639,15 +58693,6 @@
           "hours": 4,
           "type": "lab",
           "loadDetail": "4 lab = 4 periods"
-        },
-        {
-          "branch": "ECE-1",
-          "subject": "ESS. ENG. Tut. .",
-          "code": "ESS. ENG. Tut. .",
-          "room": "G-402",
-          "hours": 1,
-          "type": "tutorial",
-          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-VLSI",
@@ -58686,7 +58731,7 @@
           "loadDetail": "2 tutorial = 2 periods"
         }
       ],
-      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
+      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
@@ -58697,7 +58742,7 @@
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "13 + 1"
+      "displayLoad": "12 + 1"
     },
     "Dr.JRR": {
       "sno": 40,
@@ -58708,8 +58753,8 @@
       "designation": "Assistant Professor - SG",
       "theoryLoad": 0,
       "labLoad": 6,
-      "tutLoad": 7,
-      "totalLoad": 13,
+      "tutLoad": 6,
+      "totalLoad": 12,
       "assignedCourses": [
         {
           "branch": "CIVIL",
@@ -58737,15 +58782,6 @@
           "hours": 4,
           "type": "lab",
           "loadDetail": "4 lab = 4 periods"
-        },
-        {
-          "branch": "ECE-1",
-          "subject": "ESS. ENG. Tut. .",
-          "code": "ESS. ENG. Tut. .",
-          "room": "G-402",
-          "hours": 1,
-          "type": "tutorial",
-          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-VLSI",
@@ -58784,7 +58820,7 @@
           "loadDetail": "2 tutorial = 2 periods"
         }
       ],
-      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
+      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
@@ -58795,7 +58831,7 @@
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "13 + 1"
+      "displayLoad": "12 + 1"
     },
     "Mr. JRR": {
       "sno": 40,
@@ -58806,8 +58842,8 @@
       "designation": "Assistant Professor - SG",
       "theoryLoad": 0,
       "labLoad": 6,
-      "tutLoad": 7,
-      "totalLoad": 13,
+      "tutLoad": 6,
+      "totalLoad": 12,
       "assignedCourses": [
         {
           "branch": "CIVIL",
@@ -58835,15 +58871,6 @@
           "hours": 4,
           "type": "lab",
           "loadDetail": "4 lab = 4 periods"
-        },
-        {
-          "branch": "ECE-1",
-          "subject": "ESS. ENG. Tut. .",
-          "code": "ESS. ENG. Tut. .",
-          "room": "G-402",
-          "hours": 1,
-          "type": "tutorial",
-          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-VLSI",
@@ -58882,7 +58909,7 @@
           "loadDetail": "2 tutorial = 2 periods"
         }
       ],
-      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
+      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
@@ -58893,7 +58920,7 @@
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "13 + 1"
+      "displayLoad": "12 + 1"
     },
     "Mrs. JRR": {
       "sno": 40,
@@ -58904,8 +58931,8 @@
       "designation": "Assistant Professor - SG",
       "theoryLoad": 0,
       "labLoad": 6,
-      "tutLoad": 7,
-      "totalLoad": 13,
+      "tutLoad": 6,
+      "totalLoad": 12,
       "assignedCourses": [
         {
           "branch": "CIVIL",
@@ -58933,15 +58960,6 @@
           "hours": 4,
           "type": "lab",
           "loadDetail": "4 lab = 4 periods"
-        },
-        {
-          "branch": "ECE-1",
-          "subject": "ESS. ENG. Tut. .",
-          "code": "ESS. ENG. Tut. .",
-          "room": "G-402",
-          "hours": 1,
-          "type": "tutorial",
-          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-VLSI",
@@ -58980,7 +58998,7 @@
           "loadDetail": "2 tutorial = 2 periods"
         }
       ],
-      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
+      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
@@ -58991,7 +59009,7 @@
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "13 + 1"
+      "displayLoad": "12 + 1"
     },
     "Ms. JRR": {
       "sno": 40,
@@ -59002,8 +59020,8 @@
       "designation": "Assistant Professor - SG",
       "theoryLoad": 0,
       "labLoad": 6,
-      "tutLoad": 7,
-      "totalLoad": 13,
+      "tutLoad": 6,
+      "totalLoad": 12,
       "assignedCourses": [
         {
           "branch": "CIVIL",
@@ -59031,15 +59049,6 @@
           "hours": 4,
           "type": "lab",
           "loadDetail": "4 lab = 4 periods"
-        },
-        {
-          "branch": "ECE-1",
-          "subject": "ESS. ENG. Tut. .",
-          "code": "ESS. ENG. Tut. .",
-          "room": "G-402",
-          "hours": 1,
-          "type": "tutorial",
-          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-VLSI",
@@ -59078,7 +59087,7 @@
           "loadDetail": "2 tutorial = 2 periods"
         }
       ],
-      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
+      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
@@ -59089,7 +59098,7 @@
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "13 + 1"
+      "displayLoad": "12 + 1"
     },
     "Dr. J RajaRatnam": {
       "sno": 40,
@@ -59100,8 +59109,8 @@
       "designation": "Assistant Professor - SG",
       "theoryLoad": 0,
       "labLoad": 6,
-      "tutLoad": 7,
-      "totalLoad": 13,
+      "tutLoad": 6,
+      "totalLoad": 12,
       "assignedCourses": [
         {
           "branch": "CIVIL",
@@ -59129,15 +59138,6 @@
           "hours": 4,
           "type": "lab",
           "loadDetail": "4 lab = 4 periods"
-        },
-        {
-          "branch": "ECE-1",
-          "subject": "ESS. ENG. Tut. .",
-          "code": "ESS. ENG. Tut. .",
-          "room": "G-402",
-          "hours": 1,
-          "type": "tutorial",
-          "loadDetail": "1 tutorial = 1 periods"
         },
         {
           "branch": "ECE-VLSI",
@@ -59176,7 +59176,7 @@
           "loadDetail": "2 tutorial = 2 periods"
         }
       ],
-      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-1 → ESS. ENG. Tut. . (ESS. ENG. Tut. .) – 1 tutorial = 1 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
+      "assignments": "CIVIL → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-1 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → Essential English Lab (ESS. ENG. LAB) – 4 lab = 4 periods\nECE-VLSI → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nECE-VLSI → Essential English Lab (ESS. ENG. LAB) – 2 lab = 2 periods\nECE-2 → ESS. ENG. Tut. (ESS. ENG. Tut.) – 1 tutorial = 1 periods\nMECH → ESS. ENG. Tut. (ESS. ENG. Tut.) – 2 tutorial = 2 periods",
       "counsellingLoad": 1,
       "counselSessions": [
         {
@@ -59187,7 +59187,7 @@
           "subject": "COUNSELLING"
         }
       ],
-      "displayLoad": "13 + 1"
+      "displayLoad": "12 + 1"
     },
     "NVL": {
       "sno": 41,
@@ -60685,7 +60685,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -60775,7 +60775,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -60865,7 +60865,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -60955,7 +60955,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -61045,7 +61045,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -61135,7 +61135,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -61225,7 +61225,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "ESS. ENG. Tut.",
           "code": "ESS. ENG. Tut.",
-          "room": "E-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -64564,7 +64564,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Calculus and Linear Algebra",
           "code": "CAL & LA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -64591,7 +64591,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -64604,7 +64604,7 @@
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
@@ -64644,7 +64644,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Calculus and Linear Algebra",
           "code": "CAL & LA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -64671,7 +64671,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -64684,7 +64684,7 @@
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
@@ -64724,7 +64724,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Calculus and Linear Algebra",
           "code": "CAL & LA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -64751,7 +64751,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -64764,7 +64764,7 @@
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
@@ -64804,7 +64804,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Calculus and Linear Algebra",
           "code": "CAL & LA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -64831,7 +64831,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -64844,7 +64844,7 @@
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
@@ -64884,7 +64884,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Calculus and Linear Algebra",
           "code": "CAL & LA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -64911,7 +64911,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -64924,7 +64924,7 @@
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
@@ -64964,7 +64964,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Calculus and Linear Algebra",
           "code": "CAL & LA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -64991,7 +64991,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -65004,7 +65004,7 @@
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
@@ -65044,7 +65044,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Calculus and Linear Algebra",
           "code": "CAL & LA",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 3,
           "type": "theory",
           "loadDetail": "3 theory = 3 periods"
@@ -65071,7 +65071,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -65084,7 +65084,7 @@
           "day": "WED",
           "slot": "03:15-04:15",
           "branch": "MECH-ROBOTICS",
-          "room": "G-408",
+          "room": "G-404",
           "subject": "COUNSELLING"
         }
       ],
@@ -67715,7 +67715,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -67805,7 +67805,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -67895,7 +67895,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -67985,7 +67985,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -68075,7 +68075,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -68165,7 +68165,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -68255,7 +68255,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "CAL & LA Tut.",
           "code": "CAL & LA Tut.",
-          "room": "G-408",
+          "room": "E-412",
           "hours": 1,
           "type": "tutorial",
           "loadDetail": "1 tutorial = 1 periods"
@@ -70160,7 +70160,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Elements of Mechanical Engineering",
           "code": "EME",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 4,
           "type": "theory",
           "loadDetail": "4 theory = 4 periods"
@@ -70223,7 +70223,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Elements of Mechanical Engineering",
           "code": "EME",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 4,
           "type": "theory",
           "loadDetail": "4 theory = 4 periods"
@@ -70286,7 +70286,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Elements of Mechanical Engineering",
           "code": "EME",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 4,
           "type": "theory",
           "loadDetail": "4 theory = 4 periods"
@@ -70349,7 +70349,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Elements of Mechanical Engineering",
           "code": "EME",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 4,
           "type": "theory",
           "loadDetail": "4 theory = 4 periods"
@@ -70412,7 +70412,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Elements of Mechanical Engineering",
           "code": "EME",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 4,
           "type": "theory",
           "loadDetail": "4 theory = 4 periods"
@@ -70475,7 +70475,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Elements of Mechanical Engineering",
           "code": "EME",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 4,
           "type": "theory",
           "loadDetail": "4 theory = 4 periods"
@@ -70538,7 +70538,7 @@
           "branch": "MECH-ROBOTICS",
           "subject": "Elements of Mechanical Engineering",
           "code": "EME",
-          "room": "G-408",
+          "room": "E-411",
           "hours": 4,
           "type": "theory",
           "loadDetail": "4 theory = 4 periods"
