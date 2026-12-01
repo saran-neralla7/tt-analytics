@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Printer, CheckCircle2, AlertCircle, FileCheck } from 'lucide-react';
 import PrintFormatToggle from './PrintFormatToggle';
-import { triggerPrint } from '../utils/printUtils';
+import { triggerPrint, applyPrintFormat } from '../utils/printUtils';
 
 export default function Header({ 
   universityInfo, 
@@ -11,6 +11,10 @@ export default function Header({
 }) {
   const [showStickyBar, setShowStickyBar] = useState(false);
   const [printFormat, setPrintFormat] = useState('a4-portrait');
+
+  useEffect(() => {
+    applyPrintFormat(printFormat);
+  }, [printFormat]);
 
   useEffect(() => {
     const handleScroll = () => {

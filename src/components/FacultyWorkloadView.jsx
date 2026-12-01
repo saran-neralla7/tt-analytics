@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useRef, useEffect } from 'react';
-import { UserCheck, Search, Filter, Clock, Award, Briefcase, Users, BookOpen, ArrowUpDown, ArrowUp, ArrowDown } from 'lucide-react';
+import { UserCheck, Search, Filter, Clock, Award, Briefcase, Users, BookOpen, ArrowUpDown, ArrowUp, ArrowDown, Printer } from 'lucide-react';
 import initialData from '../data/initialData.json';
 import FacultyAvailabilitySubtab from './FacultyAvailabilitySubtab';
 import FacultyCounsellingSubtab from './FacultyCounsellingSubtab';
@@ -178,6 +178,22 @@ export default function FacultyWorkloadView({
       }
     });
   }, [filteredFaculty, totalSortOrder, facultyWorkloadMap]);
+
+  // Group filtered faculty by department with alphabetical department-wise sorting
+  const facultyByDept = useMemo(() => {
+    const groups = {};
+    filteredFaculty.forEach(f => {
+      const dept = f.dept?.trim() || 'General';
+      if (!groups[dept]) groups[dept] = [];
+      groups[dept].push(f);
+    });
+
+    const sortedDeptNames = Object.keys(groups).sort((a, b) => a.localeCompare(b));
+    return sortedDeptNames.map(deptName => ({
+      deptName,
+      faculty: groups[deptName]
+    }));
+  }, [filteredFaculty]);
 
   // Measure and synchronize dimensions for detailed view
   useEffect(() => {
@@ -731,6 +747,17 @@ export default function FacultyWorkloadView({
                     })}
                   </select>
                 </div>
+
+                {/* Print Detailed Allocations Button */}
+                <button
+                  type="button"
+                  onClick={() => window.print()}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-bold transition-all shadow-sm cursor-pointer ml-auto sm:ml-0"
+                  title="Print / Export Detailed Allocations"
+                >
+                  <Printer className="w-3.5 h-3.5" />
+                  <span>Print Allocations</span>
+                </button>
               </div>
             </div>
 
@@ -778,8 +805,23 @@ export default function FacultyWorkloadView({
             </div>
           </div>
 
-          {/* Older Detailed Faculty Workload Table with Assigned Courses */}
-          <div className="w-full bg-white rounded-xl shadow-md border-2 border-slate-700 overflow-hidden workload-card">
+          {/* Print-Only Institution & Document Header */}
+          <div className="print-only mb-3 text-center border-b-2 border-black pb-2">
+            <h1 className="text-[12pt] font-black uppercase text-black font-serif">
+              {universityInfo?.name || 'GAYATRI VIDYA PARISHAD INSTITUTE OF HIGHER LEARNING AND RESEARCH'}
+            </h1>
+            <p className="text-[8pt] font-semibold text-black">
+              DETAILED FACULTY COURSE ALLOCATIONS & WORKLOAD REPORT {universityInfo?.academicYear ? `• ACADEMIC YEAR ${universityInfo.academicYear}` : ''}
+            </p>
+            {selectedDept !== 'ALL' && (
+              <p className="text-[8.5pt] font-bold text-black uppercase mt-0.5">
+                {selectedDept} DEPARTMENT
+              </p>
+            )}
+          </div>
+
+          {/* Detailed Faculty Workload Tables Grouped by Department */}
+          <div className="w-full bg-white rounded-xl shadow-md border-2 border-slate-700 overflow-hidden workload-card print:border-none print:shadow-none print:rounded-none">
             {/* Top Horizontal Scrollbar */}
             {hasOverflow && (
               <div 
@@ -797,110 +839,147 @@ export default function FacultyWorkloadView({
             <div 
               ref={bottomScrollRef}
               onScroll={handleBottomScroll}
-              className="w-full overflow-x-auto"
+              className="w-full overflow-x-auto p-3 sm:p-4 bg-slate-50/60 print:bg-white print:p-0 print:overflow-visible"
             >
-              <table 
-                ref={tableRef}
-                className="w-full min-w-[1050px] text-xs text-left border-collapse workload-print-table border-2 border-slate-700 table-auto"
-              >
-                <thead>
-                  <tr className="bg-gray-100 text-slate-900 font-black border-b-2 border-slate-700 uppercase tracking-wider text-[11px] sm:text-xs">
-                    <th className="py-3 px-2 border-r border-gray-300 w-10 text-center whitespace-nowrap">S.No</th>
-                    <th className="py-3 px-2.5 border-r-2 border-slate-500 w-36 whitespace-nowrap">Faculty Name</th>
-                    <th className="py-3 px-1.5 border-r border-gray-300 w-16 text-center whitespace-nowrap">Short Code</th>
-                    <th className="py-3 px-2 border-r border-gray-300 w-24 whitespace-nowrap">Department</th>
-                    <th className="py-3 px-2 border-r border-gray-300 w-28 whitespace-nowrap">Designation</th>
-                    <th className="py-3 px-1 border-r border-gray-300 text-center w-14 whitespace-nowrap">Theory</th>
-                    <th className="py-3 px-1 border-r border-gray-300 text-center w-14 whitespace-nowrap">Tut.</th>
-                    <th className="py-3 px-1 border-r border-gray-300 text-center w-14 whitespace-nowrap">Lab</th>
-                    <th className="py-3 px-1.5 border-r-2 border-slate-500 text-center w-16 bg-blue-100/60 text-blue-950 font-black whitespace-nowrap">Total</th>
-                    <th className="py-3 px-3">Assigned Courses & Classes</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y-2 divide-slate-600">
-                  {filteredFaculty.map((item, index) => {
-                    const loadInfo = facultyWorkloadMap[item.fullName] || {
-                      theoryLoad: item.theoryLoad || 0,
-                      tutLoad: item.tutLoad || 0,
-                      labLoad: item.labLoad || 0,
-                      totalLoad: item.totalLoad || 0
-                    };
+              <div ref={tableRef} className="min-w-[1050px] print:min-w-0 space-y-6 print:space-y-0">
+                {facultyByDept.map((group) => {
+                  const deptTotalHours = group.faculty.reduce((sum, f) => {
+                    const info = facultyWorkloadMap[f.fullName];
+                    return sum + (info ? info.totalLoad : (f.totalLoad || 0));
+                  }, 0);
 
-                    return (
-                      <tr key={index} className="border-b-2 border-slate-600 hover:bg-slate-50/80 transition-colors">
-                        <td className="py-2.5 px-2 text-center font-bold text-slate-600 border-r border-gray-300 border-b-2 border-slate-600 text-xs whitespace-nowrap">
-                          {item.sno || index + 1}
-                        </td>
-                        <td className="py-2.5 px-2.5 font-black text-slate-950 border-r-2 border-slate-500 border-b-2 border-slate-600 text-xs sm:text-[13px] whitespace-nowrap">
-                          {item.fullName}
-                        </td>
-                        <td className="py-2.5 px-1.5 text-center border-r border-gray-300 border-b-2 border-slate-600 whitespace-nowrap">
-                          <span className="font-black text-slate-900 text-xs sm:text-[12.5px] tracking-normal">
-                            {(item.shortName || '').replace(/^(Dr\.|Mr\.|Mrs\.|Ms\.)\s*/i, '').trim() || '—'}
+                  return (
+                    <div 
+                      key={group.deptName} 
+                      className="workload-dept-section bg-white rounded-lg shadow-sm border border-slate-300 overflow-hidden print:border-none print:shadow-none print:rounded-none"
+                    >
+                      {/* Department Header Banner */}
+                      <div className="bg-slate-800 text-white px-3.5 py-2 sm:px-4 sm:py-2.5 font-black flex items-center justify-between text-xs sm:text-[13px] print:bg-slate-100 print:text-black print:border-2 print:border-black print:border-b-0 print:rounded-none">
+                        <div className="flex items-center gap-2">
+                          <span className="uppercase tracking-wider font-black text-slate-100 print:text-black">
+                            {group.deptName} DEPARTMENT
                           </span>
-                        </td>
-                        <td className="py-2.5 px-2 font-bold text-slate-800 border-r border-gray-300 border-b-2 border-slate-600 text-xs whitespace-nowrap">
-                          {item.dept || '—'}
-                        </td>
-                        <td className="py-2.5 px-2 font-semibold text-slate-700 border-r border-gray-300 border-b-2 border-slate-600 text-[11px] whitespace-nowrap">
-                          {item.designation || 'Faculty'}
-                        </td>
-                        <td className="py-2.5 px-1 text-center font-bold text-slate-800 border-r border-gray-300 border-b-2 border-slate-600 text-xs whitespace-nowrap">
-                          {loadInfo.theoryLoad} hrs
-                        </td>
-                        <td className="py-2.5 px-1 text-center font-bold text-amber-800 border-r border-gray-300 border-b-2 border-slate-600 text-xs whitespace-nowrap">
-                          {loadInfo.tutLoad || 0} hrs
-                        </td>
-                        <td className="py-2.5 px-1 text-center font-bold text-purple-800 border-r border-gray-300 border-b-2 border-slate-600 text-xs whitespace-nowrap">
-                          {loadInfo.labLoad} hrs
-                        </td>
-                        <td className="py-2.5 px-1.5 text-center font-black text-blue-950 bg-blue-50/60 border-r-2 border-slate-500 border-b-2 border-slate-600 text-xs whitespace-nowrap">
-                          {loadInfo.counsellingLoad > 0 ? (
-                            <span title={`${loadInfo.teachingLoad} Teaching + ${loadInfo.counsellingLoad} Counselling`}>
-                              {loadInfo.teachingLoad} + {loadInfo.counsellingLoad} hrs/wk
-                            </span>
-                          ) : (
-                            <span>{loadInfo.totalLoad} hrs/wk</span>
-                          )}
-                        </td>
-                        <td className="py-2.5 px-3 text-slate-800 border-b-2 border-slate-600 text-xs leading-relaxed">
-                          <div className="space-y-1">
-                            {item.assignments ? (
-                              item.assignments.split('\n').filter(Boolean).map((line, lIdx) => (
-                                <div 
-                                  key={lIdx} 
-                                  className="bg-slate-50/90 border border-slate-200 rounded px-2.5 py-1 text-slate-900 font-semibold whitespace-nowrap text-[11px] sm:text-[11.5px] leading-tight flex items-center shadow-2xs"
-                                  title={line}
-                                >
-                                  {line}
-                                </div>
-                              ))
-                            ) : null}
+                          <span className="text-slate-300 print:text-slate-700 text-[11px] font-bold">
+                            ({group.faculty.length} {group.faculty.length === 1 ? 'Faculty Member' : 'Faculty Members'})
+                          </span>
+                        </div>
+                        <div className="text-[11px] font-bold text-slate-300 print:text-black">
+                          Total Dept Workload: <span className="text-white print:text-black font-black">{deptTotalHours} hrs/wk</span>
+                        </div>
+                      </div>
 
-                            {loadInfo.counsellingSessions && loadInfo.counsellingSessions.length > 0 && (
-                              <div 
-                                className="bg-indigo-50 border border-indigo-200 rounded px-2.5 py-1 text-indigo-950 font-semibold whitespace-nowrap text-[11px] sm:text-[11.5px] leading-tight flex items-center shadow-2xs"
-                                title="Assigned Student Mentorship & Counselling Hours"
-                              >
-                                <span className="font-bold text-indigo-700 mr-1.5">🤝 Counselling:</span>
-                                {loadInfo.counsellingSessions.map((cs, cIdx) => (
-                                  <span key={cIdx} className="mr-2">
-                                    {cs.branch} ({cs.day} {cs.slot}{cs.room ? ` @ ${cs.room}` : ''})
+                      {/* Department Table */}
+                      <table 
+                        className="w-full min-w-[1050px] print:min-w-0 text-xs text-left border-collapse workload-print-table border-2 border-slate-700 print:border-2 print:border-black table-auto"
+                      >
+                        <thead>
+                          <tr className="bg-gray-100 text-slate-900 font-black border-b-2 border-slate-700 print:border-b-2 print:border-black uppercase tracking-wider text-[11px] sm:text-xs">
+                            <th className="py-2.5 px-2 border-r border-gray-300 print:border-black w-10 text-center whitespace-nowrap">S.No</th>
+                            <th className="py-2.5 px-2.5 border-r-2 border-slate-500 print:border-black w-36 whitespace-nowrap">Faculty Name</th>
+                            <th className="py-2.5 px-1.5 border-r border-gray-300 print:border-black w-16 text-center whitespace-nowrap">Short Code</th>
+                            <th className="py-2.5 px-2 border-r border-gray-300 print:border-black w-24 whitespace-nowrap">Department</th>
+                            <th className="py-2.5 px-2 border-r border-gray-300 print:border-black w-28 whitespace-nowrap">Designation</th>
+                            <th className="py-2.5 px-1 border-r border-gray-300 print:border-black text-center w-14 whitespace-nowrap">Theory</th>
+                            <th className="py-2.5 px-1 border-r border-gray-300 print:border-black text-center w-14 whitespace-nowrap">Tut.</th>
+                            <th className="py-2.5 px-1 border-r border-gray-300 print:border-black text-center w-14 whitespace-nowrap">Lab</th>
+                            <th className="py-2.5 px-1.5 border-r-2 border-slate-500 print:border-black text-center w-16 bg-blue-100/60 print:bg-gray-100 text-blue-950 print:text-black font-black whitespace-nowrap">Total</th>
+                            <th className="py-2.5 px-3">Assigned Courses & Classes</th>
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y-2 divide-slate-600 print:divide-black">
+                          {group.faculty.map((item, index) => {
+                            const loadInfo = facultyWorkloadMap[item.fullName] || {
+                              theoryLoad: item.theoryLoad || 0,
+                              tutLoad: item.tutLoad || 0,
+                              labLoad: item.labLoad || 0,
+                              totalLoad: item.totalLoad || 0
+                            };
+
+                            return (
+                              <tr key={item.fullName || index} className="border-b-2 border-slate-600 print:border-black hover:bg-slate-50/80 transition-colors">
+                                <td className="py-2.5 px-2 text-center font-bold text-slate-600 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                  {item.sno || index + 1}
+                                </td>
+                                <td className="py-2.5 px-2.5 font-black text-slate-950 print:text-black border-r-2 border-slate-500 print:border-black border-b-2 border-slate-600 print:border-black text-xs sm:text-[13px] whitespace-nowrap">
+                                  {item.fullName}
+                                </td>
+                                <td className="py-2.5 px-1.5 text-center border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black whitespace-nowrap">
+                                  <span className="font-black text-slate-900 print:text-black text-xs sm:text-[12.5px] tracking-normal">
+                                    {(item.shortName || '').replace(/^(Dr\.|Mr\.|Mrs\.|Ms\.)\s*/i, '').trim() || '—'}
                                   </span>
-                                ))}
-                              </div>
-                            )}
+                                </td>
+                                <td className="py-2.5 px-2 font-bold text-slate-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                  {item.dept || '—'}
+                                </td>
+                                <td className="py-2.5 px-2 font-semibold text-slate-700 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-[11px] whitespace-nowrap">
+                                  {item.designation || 'Faculty'}
+                                </td>
+                                <td className="py-2.5 px-1 text-center font-bold text-slate-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                  {loadInfo.theoryLoad} hrs
+                                </td>
+                                <td className="py-2.5 px-1 text-center font-bold text-amber-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                  {loadInfo.tutLoad || 0} hrs
+                                </td>
+                                <td className="py-2.5 px-1 text-center font-bold text-purple-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                  {loadInfo.labLoad} hrs
+                                </td>
+                                <td className="py-2.5 px-1.5 text-center font-black text-blue-950 bg-blue-50/60 print:bg-transparent print:text-black border-r-2 border-slate-500 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                  {loadInfo.counsellingLoad > 0 ? (
+                                    <span title={`${loadInfo.teachingLoad} Teaching + ${loadInfo.counsellingLoad} Counselling`}>
+                                      {loadInfo.teachingLoad} + {loadInfo.counsellingLoad} hrs/wk
+                                    </span>
+                                  ) : (
+                                    <span>{loadInfo.totalLoad} hrs/wk</span>
+                                  )}
+                                </td>
+                                <td className="py-2.5 px-3 text-slate-800 print:text-black border-b-2 border-slate-600 print:border-black text-xs leading-relaxed">
+                                  <div className="space-y-1">
+                                    {item.assignments ? (
+                                      item.assignments.split('\n').filter(Boolean).map((line, lIdx) => (
+                                        <div 
+                                          key={lIdx} 
+                                          className="bg-slate-50/90 print:bg-transparent print:border-none print:p-0 border border-slate-200 rounded px-2.5 py-1 text-slate-900 print:text-black font-semibold whitespace-nowrap text-[11px] sm:text-[11.5px] leading-tight flex items-center shadow-2xs"
+                                          title={line}
+                                        >
+                                          {line}
+                                        </div>
+                                      ))
+                                    ) : null}
 
-                            {!item.assignments && (!loadInfo.counsellingSessions || loadInfo.counsellingSessions.length === 0) && (
-                              <span className="text-gray-400 italic">No assigned classes listed</span>
-                            )}
-                          </div>
-                        </td>
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
+                                    {loadInfo.counsellingSessions && loadInfo.counsellingSessions.length > 0 && (
+                                      <div 
+                                        className="bg-indigo-50 print:bg-transparent print:border-none print:p-0 border border-indigo-200 rounded px-2.5 py-1 text-indigo-950 print:text-black font-semibold whitespace-nowrap text-[11px] sm:text-[11.5px] leading-tight flex items-center shadow-2xs"
+                                        title="Assigned Student Mentorship & Counselling Hours"
+                                      >
+                                        <span className="font-bold text-indigo-700 print:text-black mr-1.5">🤝 Counselling:</span>
+                                        {loadInfo.counsellingSessions.map((cs, cIdx) => (
+                                          <span key={cIdx} className="mr-2">
+                                            {cs.branch} ({cs.day} {cs.slot}{cs.room ? ` @ ${cs.room}` : ''})
+                                          </span>
+                                        ))}
+                                      </div>
+                                    )}
+
+                                    {!item.assignments && (!loadInfo.counsellingSessions || loadInfo.counsellingSessions.length === 0) && (
+                                      <span className="text-gray-400 italic">No assigned classes listed</span>
+                                    )}
+                                  </div>
+                                </td>
+                              </tr>
+                            );
+                          })}
+                        </tbody>
+                      </table>
+                    </div>
+                  );
+                })}
+
+                {facultyByDept.length === 0 && (
+                  <div className="p-8 text-center text-gray-500 font-semibold bg-white rounded-lg border border-gray-200">
+                    No faculty members match your search criteria.
+                  </div>
+                )}
+              </div>
             </div>
           </div>
         </>

@@ -67,14 +67,6 @@ th, td {
     margin: 5mm 5mm;
   }
 
-  .branch-print-page {
-    page: branchA3Landscape;
-  }
-
-  .dept-print-page {
-    page: branchA3Landscape;
-  }
-
   .individual-print-mode {
     page: individualA4Portrait;
   }
@@ -195,6 +187,8 @@ th, td {
   .branch-print-page .branch-main-timetable {
     border: 1.5px solid #000 !important;
     width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
     height: auto !important;
     flex: none !important;
     table-layout: fixed !important;
@@ -765,6 +759,23 @@ th, td {
   }
 
   /* FACULTY WORKLOAD SHEET PRINT STYLING (Multi-page clean layout with repeating header) */
+  .workload-dept-section {
+    page-break-after: always !important;
+    break-after: page !important;
+    page-break-inside: auto !important;
+    break-inside: auto !important;
+    display: block !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .workload-dept-section:last-child {
+    page-break-after: auto !important;
+    break-after: auto !important;
+  }
+
   .workload-card {
     box-shadow: none !important;
     border: 1px solid #475569 !important;
