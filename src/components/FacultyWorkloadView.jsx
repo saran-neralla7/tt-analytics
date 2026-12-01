@@ -821,7 +821,7 @@ export default function FacultyWorkloadView({
           </div>
 
           {/* Detailed Faculty Workload Tables Grouped by Department */}
-          <div className="w-full bg-white rounded-xl shadow-md border-2 border-slate-700 overflow-hidden workload-card print:border-none print:shadow-none print:rounded-none">
+          <div className="w-full bg-white rounded-xl shadow-md border-2 border-slate-700 overflow-hidden workload-card print:border-none print:shadow-none print:rounded-none print:overflow-visible">
             {/* Top Horizontal Scrollbar */}
             {hasOverflow && (
               <div 
@@ -841,7 +841,7 @@ export default function FacultyWorkloadView({
               onScroll={handleBottomScroll}
               className="w-full overflow-x-auto p-3 sm:p-4 bg-slate-50/60 print:bg-white print:p-0 print:overflow-visible"
             >
-              <div ref={tableRef} className="min-w-[1050px] print:min-w-0 space-y-6 print:space-y-0">
+              <div ref={tableRef} className="min-w-[1050px] print:min-w-0 space-y-6 print:space-y-0 detailed-alloc-wrapper">
                 {facultyByDept.map((group) => {
                   const deptTotalHours = group.faculty.reduce((sum, f) => {
                     const info = facultyWorkloadMap[f.fullName];
@@ -851,10 +851,10 @@ export default function FacultyWorkloadView({
                   return (
                     <div 
                       key={group.deptName} 
-                      className="workload-dept-section bg-white rounded-lg shadow-sm border border-slate-300 overflow-hidden print:border-none print:shadow-none print:rounded-none"
+                      className="workload-dept-section bg-white rounded-lg shadow-sm border border-slate-300 overflow-hidden print:border-none print:shadow-none print:rounded-none print:overflow-visible"
                     >
                       {/* Department Header Banner */}
-                      <div className="bg-slate-800 text-white px-3.5 py-2 sm:px-4 sm:py-2.5 font-black flex items-center justify-between text-xs sm:text-[13px] print:bg-slate-100 print:text-black print:border-2 print:border-black print:border-b-0 print:rounded-none">
+                      <div className="workload-dept-banner bg-slate-800 text-white px-3.5 py-2 sm:px-4 sm:py-2.5 font-black flex items-center justify-between text-xs sm:text-[13px] print:bg-slate-100 print:text-black print:border-2 print:border-black print:border-b-0 print:rounded-none">
                         <div className="flex items-center gap-2">
                           <span className="uppercase tracking-wider font-black text-slate-100 print:text-black">
                             {group.deptName} DEPARTMENT
@@ -870,20 +870,20 @@ export default function FacultyWorkloadView({
 
                       {/* Department Table */}
                       <table 
-                        className="w-full min-w-[1050px] print:min-w-0 text-xs text-left border-collapse workload-print-table border-2 border-slate-700 print:border-2 print:border-black table-auto"
+                        className="w-full min-w-[1050px] print:min-w-0 text-xs text-left border-collapse workload-print-table detailed-alloc-table border-2 border-slate-700 print:border-2 print:border-black table-auto"
                       >
                         <thead>
                           <tr className="bg-gray-100 text-slate-900 font-black border-b-2 border-slate-700 print:border-b-2 print:border-black uppercase tracking-wider text-[11px] sm:text-xs">
-                            <th className="py-2.5 px-2 border-r border-gray-300 print:border-black w-10 text-center whitespace-nowrap">S.No</th>
-                            <th className="py-2.5 px-2.5 border-r-2 border-slate-500 print:border-black w-36 whitespace-nowrap">Faculty Name</th>
-                            <th className="py-2.5 px-1.5 border-r border-gray-300 print:border-black w-16 text-center whitespace-nowrap">Short Code</th>
-                            <th className="py-2.5 px-2 border-r border-gray-300 print:border-black w-24 whitespace-nowrap">Department</th>
-                            <th className="py-2.5 px-2 border-r border-gray-300 print:border-black w-28 whitespace-nowrap">Designation</th>
-                            <th className="py-2.5 px-1 border-r border-gray-300 print:border-black text-center w-14 whitespace-nowrap">Theory</th>
-                            <th className="py-2.5 px-1 border-r border-gray-300 print:border-black text-center w-14 whitespace-nowrap">Tut.</th>
-                            <th className="py-2.5 px-1 border-r border-gray-300 print:border-black text-center w-14 whitespace-nowrap">Lab</th>
-                            <th className="py-2.5 px-1.5 border-r-2 border-slate-500 print:border-black text-center w-16 bg-blue-100/60 print:bg-gray-100 text-blue-950 print:text-black font-black whitespace-nowrap">Total</th>
-                            <th className="py-2.5 px-3">Assigned Courses & Classes</th>
+                            <th className="py-2.5 px-2 border-r border-gray-300 print:border-black w-10 text-center whitespace-nowrap print:whitespace-normal">S.No</th>
+                            <th className="py-2.5 px-2.5 border-r-2 border-slate-500 print:border-black w-36 whitespace-nowrap print:whitespace-normal">Faculty Name</th>
+                            <th className="py-2.5 px-1.5 border-r border-gray-300 print:border-black w-16 text-center whitespace-nowrap print:whitespace-normal">Short Code</th>
+                            <th className="py-2.5 px-2 border-r border-gray-300 print:border-black w-24 whitespace-nowrap print:whitespace-normal">Department</th>
+                            <th className="py-2.5 px-2 border-r border-gray-300 print:border-black w-28 whitespace-nowrap print:whitespace-normal">Designation</th>
+                            <th className="py-2.5 px-1 border-r border-gray-300 print:border-black text-center w-14 whitespace-nowrap print:whitespace-normal">Theory</th>
+                            <th className="py-2.5 px-1 border-r border-gray-300 print:border-black text-center w-14 whitespace-nowrap print:whitespace-normal">Tut.</th>
+                            <th className="py-2.5 px-1 border-r border-gray-300 print:border-black text-center w-14 whitespace-nowrap print:whitespace-normal">Lab</th>
+                            <th className="py-2.5 px-1.5 border-r-2 border-slate-500 print:border-black text-center w-16 bg-blue-100/60 print:bg-gray-100 text-blue-950 print:text-black font-black whitespace-nowrap print:whitespace-normal">Total</th>
+                            <th className="py-2.5 px-3 print:whitespace-normal">Assigned Courses & Classes</th>
                           </tr>
                         </thead>
                         <tbody className="divide-y-2 divide-slate-600 print:divide-black">
@@ -897,33 +897,33 @@ export default function FacultyWorkloadView({
 
                             return (
                               <tr key={item.fullName || index} className="border-b-2 border-slate-600 print:border-black hover:bg-slate-50/80 transition-colors">
-                                <td className="py-2.5 px-2 text-center font-bold text-slate-600 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                <td className="py-2.5 px-2 text-center font-bold text-slate-600 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap print:whitespace-normal">
                                   {item.sno || index + 1}
                                 </td>
-                                <td className="py-2.5 px-2.5 font-black text-slate-950 print:text-black border-r-2 border-slate-500 print:border-black border-b-2 border-slate-600 print:border-black text-xs sm:text-[13px] whitespace-nowrap">
+                                <td className="py-2.5 px-2.5 font-black text-slate-950 print:text-black border-r-2 border-slate-500 print:border-black border-b-2 border-slate-600 print:border-black text-xs sm:text-[13px] whitespace-nowrap print:whitespace-normal">
                                   {item.fullName}
                                 </td>
-                                <td className="py-2.5 px-1.5 text-center border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black whitespace-nowrap">
+                                <td className="py-2.5 px-1.5 text-center border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black whitespace-nowrap print:whitespace-normal">
                                   <span className="font-black text-slate-900 print:text-black text-xs sm:text-[12.5px] tracking-normal">
                                     {(item.shortName || '').replace(/^(Dr\.|Mr\.|Mrs\.|Ms\.)\s*/i, '').trim() || '—'}
                                   </span>
                                 </td>
-                                <td className="py-2.5 px-2 font-bold text-slate-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                <td className="py-2.5 px-2 font-bold text-slate-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap print:whitespace-normal">
                                   {item.dept || '—'}
                                 </td>
-                                <td className="py-2.5 px-2 font-semibold text-slate-700 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-[11px] whitespace-nowrap">
+                                <td className="py-2.5 px-2 font-semibold text-slate-700 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-[11px] whitespace-nowrap print:whitespace-normal">
                                   {item.designation || 'Faculty'}
                                 </td>
-                                <td className="py-2.5 px-1 text-center font-bold text-slate-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                <td className="py-2.5 px-1 text-center font-bold text-slate-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap print:whitespace-normal">
                                   {loadInfo.theoryLoad} hrs
                                 </td>
-                                <td className="py-2.5 px-1 text-center font-bold text-amber-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                <td className="py-2.5 px-1 text-center font-bold text-amber-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap print:whitespace-normal">
                                   {loadInfo.tutLoad || 0} hrs
                                 </td>
-                                <td className="py-2.5 px-1 text-center font-bold text-purple-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                <td className="py-2.5 px-1 text-center font-bold text-purple-800 print:text-black border-r border-gray-300 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap print:whitespace-normal">
                                   {loadInfo.labLoad} hrs
                                 </td>
-                                <td className="py-2.5 px-1.5 text-center font-black text-blue-950 bg-blue-50/60 print:bg-transparent print:text-black border-r-2 border-slate-500 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap">
+                                <td className="py-2.5 px-1.5 text-center font-black text-blue-950 bg-blue-50/60 print:bg-transparent print:text-black border-r-2 border-slate-500 print:border-black border-b-2 border-slate-600 print:border-black text-xs whitespace-nowrap print:whitespace-normal">
                                   {loadInfo.counsellingLoad > 0 ? (
                                     <span title={`${loadInfo.teachingLoad} Teaching + ${loadInfo.counsellingLoad} Counselling`}>
                                       {loadInfo.teachingLoad} + {loadInfo.counsellingLoad} hrs/wk
@@ -933,12 +933,12 @@ export default function FacultyWorkloadView({
                                   )}
                                 </td>
                                 <td className="py-2.5 px-3 text-slate-800 print:text-black border-b-2 border-slate-600 print:border-black text-xs leading-relaxed">
-                                  <div className="space-y-1">
+                                  <div className="space-y-1 print:space-y-0.5">
                                     {item.assignments ? (
                                       item.assignments.split('\n').filter(Boolean).map((line, lIdx) => (
                                         <div 
                                           key={lIdx} 
-                                          className="bg-slate-50/90 print:bg-transparent print:border-none print:p-0 border border-slate-200 rounded px-2.5 py-1 text-slate-900 print:text-black font-semibold whitespace-nowrap text-[11px] sm:text-[11.5px] leading-tight flex items-center shadow-2xs"
+                                          className="detailed-alloc-course-line bg-slate-50/90 print:bg-transparent print:border-none print:p-0 border border-slate-200 rounded px-2.5 py-1 text-slate-900 print:text-black font-semibold whitespace-nowrap print:whitespace-normal text-[11px] sm:text-[11.5px] leading-tight flex print:block items-center shadow-2xs"
                                           title={line}
                                         >
                                           {line}
@@ -948,7 +948,7 @@ export default function FacultyWorkloadView({
 
                                     {loadInfo.counsellingSessions && loadInfo.counsellingSessions.length > 0 && (
                                       <div 
-                                        className="bg-indigo-50 print:bg-transparent print:border-none print:p-0 border border-indigo-200 rounded px-2.5 py-1 text-indigo-950 print:text-black font-semibold whitespace-nowrap text-[11px] sm:text-[11.5px] leading-tight flex items-center shadow-2xs"
+                                        className="detailed-alloc-course-line bg-indigo-50 print:bg-transparent print:border-none print:p-0 border border-indigo-200 rounded px-2.5 py-1 text-indigo-950 print:text-black font-semibold whitespace-nowrap print:whitespace-normal text-[11px] sm:text-[11.5px] leading-tight flex print:block items-center shadow-2xs"
                                         title="Assigned Student Mentorship & Counselling Hours"
                                       >
                                         <span className="font-bold text-indigo-700 print:text-black mr-1.5">🤝 Counselling:</span>
